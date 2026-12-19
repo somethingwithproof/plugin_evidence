@@ -197,7 +197,7 @@ jobs:
         cd ${{ github.workspace }}/cacti
         include/vendor/bin/pest --configuration=plugins/evidence/phpunit.xml \
           --coverage-clover=plugins/evidence/coverage/clover.xml \
-          plugins/evidence/tests/Security
+          plugins/evidence/tests/security
 
     - name: Upload coverage report
       if: always()
