@@ -14,7 +14,7 @@
     </php>
     <testsuites>
         <testsuite name="Plugin Evidence">
-            <directory>tests/Security</directory>
+            <directory suffix="_test.php">tests/security</directory>
         </testsuite>
     </testsuites>
 
